@@ -1,0 +1,19 @@
+{
+  "name": "salable-notion-worker",
+  "version": "1.0.0",
+  "description": "Example Notion Worker integration for Salable billing, checkout, entitlements, and metered usage",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "check": "npm run build",
+    "dev": "npm run build"
+  },
+  "dependencies": {
+    "@notionhq/workers": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  }
+}
